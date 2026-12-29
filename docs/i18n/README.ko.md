@@ -7,7 +7,8 @@
 **macOS에서 응답하지 않는 유니버설 컨트롤 연결을 한 번의 클릭으로 복구합니다.**
 
 [![테스트](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![최신 태그](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![최신 릴리스](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![macOS ZIP 다운로드](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](../../README.md)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![라이선스: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](../../LICENSE)
@@ -39,6 +40,10 @@
 - 소스에서 빌드하려면 Apple 명령어 도구와 Swift 5.9 이상.
 
 ## 빠른 시작
+
+**[최신 macOS 릴리스 다운로드](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+소스에서 빌드하려면:
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git

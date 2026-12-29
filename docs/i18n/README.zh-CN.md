@@ -7,7 +7,8 @@
 **在 macOS 上一键恢复失效的通用控制连接。**
 
 [![测试状态](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![最新标签](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![最新 Release](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![下载 macOS ZIP](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](../../README.md)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![许可证：MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](../../LICENSE)
@@ -52,6 +53,10 @@
 - 从源码构建需要 Apple 命令行开发工具和 Swift 5.9 或更高版本。
 
 ## 快速开始
+
+**[下载最新 macOS Release](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+从源码构建：
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git

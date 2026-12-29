@@ -7,7 +7,8 @@
 **macOS で応答しない Universal Control 接続をワンクリックで復旧します。**
 
 [![テスト](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![最新タグ](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![最新リリース](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![macOS ZIP をダウンロード](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](../../README.md)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![ライセンス: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](../../LICENSE)
@@ -39,6 +40,10 @@ Universal Control のマスタースイッチだけをリセットし、ポイ�
 - ソースからビルドする場合は、Apple コマンドライン開発者ツールと Swift 5.9 以降。
 
 ## クイックスタート
+
+**[最新の macOS リリースをダウンロード](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+ソースからビルドする場合：
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git

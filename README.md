@@ -7,7 +7,8 @@
 **One-click recovery for unresponsive Universal Control connections on macOS.**
 
 [![Tests](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![Latest tag](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![Latest release](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![Download for macOS](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
@@ -52,6 +53,10 @@ A native macOS menu-bar app that resets only the Universal Control master switch
 - Apple command-line developer tools with Swift 5.9 or later to build from source.
 
 ## Quick Start
+
+**[Download the latest macOS release](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+To build from source:
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git

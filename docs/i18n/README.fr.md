@@ -7,7 +7,8 @@
 **Rétablissez en un clic les connexions Universal Control qui ne répondent plus sur macOS.**
 
 [![Tests](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![Dernière étiquette](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![Dernière version](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![Télécharger le ZIP macOS](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](../../README.md)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![Licence : MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](../../LICENSE)
@@ -39,6 +40,10 @@ Une application native pour la barre des menus de macOS qui réinitialise unique
 - Les outils de développement en ligne de commande d’Apple et Swift 5.9 ou ultérieur pour compiler.
 
 ## Démarrage rapide
+
+**[Télécharger la dernière version macOS](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+Pour compiler depuis les sources :
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git

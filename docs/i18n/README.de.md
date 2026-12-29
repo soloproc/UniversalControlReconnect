@@ -7,7 +7,8 @@
 **Stellen Sie nicht reagierende Universal-Control-Verbindungen unter macOS mit einem Klick wieder her.**
 
 [![Tests](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml/badge.svg)](https://github.com/soloproc/UniversalControlReconnect/actions/workflows/tests.yml)
-[![Neuestes Tag](https://img.shields.io/github/v/tag/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/tags)
+[![Neuestes Release](https://img.shields.io/github/v/release/soloproc/UniversalControlReconnect)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
+[![macOS-ZIP herunterladen](https://img.shields.io/badge/download-macOS%20ZIP-34D058?logo=apple&logoColor=white)](https://github.com/soloproc/UniversalControlReconnect/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](../../README.md)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://www.swift.org/)
 [![Lizenz: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](../../LICENSE)
@@ -39,6 +40,10 @@ Eine native macOS-App für die Menüleiste, die nur den Hauptschalter von Univer
 - Apple-Befehlszeilen-Entwicklerwerkzeuge und Swift 5.9 oder neuer zum Kompilieren.
 
 ## Schnellstart
+
+**[Neuestes macOS-Release herunterladen](https://github.com/soloproc/UniversalControlReconnect/releases/latest)**
+
+Zum Kompilieren aus dem Quellcode:
 
 ```sh
 git clone https://github.com/soloproc/UniversalControlReconnect.git
