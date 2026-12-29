@@ -1,0 +1,63 @@
+name: Feature request
+description: Suggest an improvement or new capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what you are trying to accomplish. A focused use case is more useful than a broad feature list.
+
+        **Privacy:** do not include personal device names, device IDs, account names, IP addresses, or private logs.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing open and closed issues for the same request.
+          required: true
+        - label: This request contains no personal or sensitive information.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What limitation are you experiencing, and when does it matter?
+      placeholder: "When Universal Control stops working, I need to …"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest useful behavior change, including any relevant settings or UI.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional. What workarounds or alternative designs did you consider?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Reconnect behavior
+        - Menu-bar interface
+        - Session verification and logs
+        - Accessibility permission flow
+        - Build, packaging, or releases
+        - Documentation or translations
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional. Add mockups or examples without personal information.
+    validations:
+      required: false

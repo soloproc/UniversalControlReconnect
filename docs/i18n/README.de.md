@@ -101,7 +101,8 @@ Die englische Dokumentation ist maßgeblich. Verbesserungen und neue Übersetzun
 ## Mitwirken und Unterstützung
 
 - Lesen Sie den [Leitfaden für Beiträge](../../CONTRIBUTING.md).
-- Melden Sie Fehler oder schlagen Sie Funktionen über [GitHub Issues](https://github.com/soloproc/UniversalControlReconnect/issues) vor.
+- Melden Sie Fehler über das [Bug-Meldeformular](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml).
+- Schlagen Sie Funktionen über das [Formular für Funktionswünsche](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml) vor.
 - Geben Sie reproduzierbare Schritte und Testergebnisse an, entfernen Sie jedoch persönliche Gerätenamen, Kennungen und private Protokolle.
 
 ## Lizenz

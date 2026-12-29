@@ -120,7 +120,8 @@ English is the canonical documentation source. Translation improvements and new 
 ## Contributing and Support
 
 - Read the [Contributing Guide](CONTRIBUTING.md).
-- Report bugs or request features through [GitHub Issues](https://github.com/soloproc/UniversalControlReconnect/issues).
+- Report bugs using the [Bug report form](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml).
+- Request features using the [Feature request form](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml).
 - Include reproducible steps and test output, but remove personal device names, identifiers, and private logs.
 
 ## License

@@ -101,7 +101,8 @@ swift build -c release
 ## 貢獻與支援
 
 - 閱讀[貢獻指南](../../CONTRIBUTING.md)。
-- 透過 [GitHub Issues](https://github.com/soloproc/UniversalControlReconnect/issues) 回報問題或提出功能建議。
+- 使用 [Bug 回報表單](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml) 回報問題。
+- 使用[功能建議表單](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)提出建議。
 - 提供可重現步驟與測試輸出時，請移除個人裝置名稱、識別碼與隱私日誌。
 
 ## 授權條款

@@ -101,7 +101,8 @@ swift build -c release
 ## 기여 및 지원
 
 - [기여 가이드](../../CONTRIBUTING.md)를 읽어주세요.
-- 버그 보고와 기능 제안은 [GitHub Issues](https://github.com/soloproc/UniversalControlReconnect/issues)를 이용하세요.
+- 버그는 [버그 보고 양식](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml)으로 보고하세요.
+- 기능 제안은 [기능 요청 양식](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)으로 보내주세요.
 - 재현 단계와 테스트 출력을 포함하되 개인 기기 이름, 식별자, 비공개 로그는 제거하세요.
 
 ## 라이선스
