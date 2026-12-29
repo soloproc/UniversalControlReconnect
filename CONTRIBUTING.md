@@ -42,4 +42,4 @@ It opens Display settings, toggles the real Universal Control master switch, and
 
 Explain the user-visible problem, the change, and how you verified it. Include test output for behavioral changes. Do not include private logs or personal device identifiers in issues, commits, or pull requests.
 
-By contributing, you agree that your contributions are licensed under the MIT License.
+By contributing, you agree that your contributions are licensed under the MIT + NO CLAUDE License (MITNC-1.0). Releases up to and including v1.0.0 remain under the MIT License.

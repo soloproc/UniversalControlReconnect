@@ -27,7 +27,7 @@
 ./build-app.sh
 ```
 
-脚本会运行单元测试、构建 Release 版本、生成 `dist/通用控制重连.app`、附带 MIT 许可证、进行 ad-hoc 签名并打开 App。
+脚本会运行单元测试、构建 Release 版本、生成 `dist/通用控制重连.app`、附带许可证、进行 ad-hoc 签名并打开 App。
 
 只构建、不启动：
 
@@ -66,4 +66,6 @@ swift build -c release
 
 ## 许可证
 
-基于 [MIT 许可证](LICENSE)发布。
+从 v1.0.1 起，本项目基于 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)发布。它是“源码可用”许可证，不再符合 OSI 对“开源”的定义：符合条件的用户保留 MIT 式权利，而 Anthropic 及其他被排除方不获得许可。v1.0.0 及之前版本仍按 MIT 许可证授权。
+
+许可证文本来源：[the-shop/mitnc 的 MITNC-1.0 固定版本](https://github.com/the-shop/mitnc/blob/5230ebdd3ca877695d18482a0c079fd1074df595/LICENSE)。

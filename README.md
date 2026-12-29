@@ -28,7 +28,7 @@ Install Apple's command-line developer tools with Swift 5.9 or later, clone the 
 ./build-app.sh
 ```
 
-The script runs the unit tests, creates a release build, packages `dist/通用控制重连.app`, includes the MIT license, applies an ad-hoc signature, and opens the app.
+The script runs the unit tests, creates a release build, packages `dist/通用控制重连.app`, includes the license, applies an ad-hoc signature, and opens the app.
 
 To build without launching:
 
@@ -67,4 +67,6 @@ The real reset integration test is skipped by default because it changes a live 
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Starting with v1.0.1, this project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source: eligible users retain MIT-style rights, while Anthropic and other Excluded Parties receive no license. Releases up to and including v1.0.0 remain under the MIT License.
+
+License text source: [the-shop/mitnc, pinned MITNC-1.0 text](https://github.com/the-shop/mitnc/blob/5230ebdd3ca877695d18482a0c079fd1074df595/LICENSE).
