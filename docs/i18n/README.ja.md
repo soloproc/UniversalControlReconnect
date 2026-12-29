@@ -103,7 +103,7 @@ swift build -c release
 - [コントリビューションガイド](../../CONTRIBUTING.md)をお読みください。
 - 不具合は[バグ報告フォーム](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml)から報告してください。
 - 機能提案は[機能リクエストフォーム](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)から送信してください。
-- [セキュリティポリシー](../../SECURITY.md)、[行動規範](../../CODE_OF_CONDUCT.md)、[変更履歴](../../CHANGELOG.md)、[リリース手順](../RELEASING.md)もご覧ください。
+- [セキュリティポリシー](../../SECURITY.md)、[行動規範](../../CODE_OF_CONDUCT.md)、[変更履歴](../../CHANGELOG.md)、[リリース手順](../RELEASING.md)、[リポジトリとコミットの規則](../REPOSITORY.md)もご覧ください。
 - 再現手順とテスト出力を含め、個人のデバイス名、識別子、非公開ログは削除してください。
 
 ## ライセンス

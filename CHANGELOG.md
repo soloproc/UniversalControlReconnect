@@ -15,6 +15,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Security policy, Contributor Covenant Code of Conduct, and pull request template.
 - Editor and Git text-normalization rules, CODEOWNERS, and GitHub Actions Dependabot updates.
 - Tag-triggered release automation for future versions.
+- Physical local-runtime isolation, compatibility links, and documented public/version boundaries.
+- Pre-commit and CI enforcement for ignored files, common credentials, local identifiers, and tests.
 
 ### Changed
 

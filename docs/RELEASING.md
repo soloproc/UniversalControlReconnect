@@ -12,10 +12,11 @@ The repository automates packaging after a maintainer pushes a version tag. The 
 ## 2. Verify locally
 
 ```sh
+./Scripts/check-public.sh
 OPEN_APP=0 ./build-app.sh
 ```
 
-This runs unit tests, builds the release executable, packages and signs the app, and verifies the signature. The live system-reset integration test remains opt-in.
+The public check rejects ignored tracked files and common private information before tests run. The build script then runs unit tests, builds the release executable, packages and signs the app, and verifies the signature. The live system-reset integration test remains opt-in.
 
 ## 3. Commit and tag
 

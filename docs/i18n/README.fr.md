@@ -103,7 +103,7 @@ La documentation anglaise fait référence. Les améliorations et nouvelles trad
 - Consultez le [guide de contribution](../../CONTRIBUTING.md).
 - Signalez les anomalies via le [formulaire de rapport de bogue](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml).
 - Proposez des fonctionnalités via le [formulaire de demande de fonctionnalité](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml).
-- Consultez la [politique de sécurité](../../SECURITY.md), le [code de conduite](../../CODE_OF_CONDUCT.md), le [journal des modifications](../../CHANGELOG.md) et le [processus de publication](../RELEASING.md).
+- Consultez la [politique de sécurité](../../SECURITY.md), le [code de conduite](../../CODE_OF_CONDUCT.md), le [journal des modifications](../../CHANGELOG.md), le [processus de publication](../RELEASING.md) et les [règles du dépôt et des commits](../REPOSITORY.md).
 - Fournissez des étapes reproductibles et les résultats des tests, en supprimant les noms et identifiants personnels d’appareils ainsi que les journaux privés.
 
 ## Licence

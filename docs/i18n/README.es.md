@@ -103,7 +103,7 @@ La documentación en inglés es la referencia principal. Se agradecen mejoras y 
 - Lee la [guía de contribución](../../CONTRIBUTING.md).
 - Informa de errores mediante el [formulario de informe de errores](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml).
 - Propón funciones mediante el [formulario de solicitud de funciones](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml).
-- Consulta la [política de seguridad](../../SECURITY.md), el [código de conducta](../../CODE_OF_CONDUCT.md), el [registro de cambios](../../CHANGELOG.md) y el [proceso de publicación](../RELEASING.md).
+- Consulta la [política de seguridad](../../SECURITY.md), el [código de conducta](../../CODE_OF_CONDUCT.md), el [registro de cambios](../../CHANGELOG.md), el [proceso de publicación](../RELEASING.md) y las [reglas del repositorio y de commits](../REPOSITORY.md).
 - Incluye pasos reproducibles y resultados de pruebas, eliminando nombres e identificadores personales de dispositivos y registros privados.
 
 ## Licencia

@@ -1,15 +1,16 @@
 # macOS
 .DS_Store
 
-# SwiftPM and local app builds
-.build/
-build/
-dist/
+# SwiftPM and local app builds (directories or compatibility symlinks)
+.build
+build
+dist
 
-# Local diagnostics, internal plans, and archived experiments
-diagnostics/
-docs/superpowers/
-.local-archive/
+# Local runtime, diagnostics, internal plans, and archived experiments
+.local-runtime/
+diagnostics
+docs/superpowers
+.local-archive
 
 # Xcode user state
 *.xcuserstate

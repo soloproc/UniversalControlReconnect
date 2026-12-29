@@ -103,7 +103,7 @@ Die englische Dokumentation ist maßgeblich. Verbesserungen und neue Übersetzun
 - Lesen Sie den [Leitfaden für Beiträge](../../CONTRIBUTING.md).
 - Melden Sie Fehler über das [Bug-Meldeformular](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml).
 - Schlagen Sie Funktionen über das [Formular für Funktionswünsche](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml) vor.
-- Lesen Sie die [Sicherheitsrichtlinie](../../SECURITY.md), den [Verhaltenskodex](../../CODE_OF_CONDUCT.md), das [Änderungsprotokoll](../../CHANGELOG.md) und den [Veröffentlichungsprozess](../RELEASING.md).
+- Lesen Sie die [Sicherheitsrichtlinie](../../SECURITY.md), den [Verhaltenskodex](../../CODE_OF_CONDUCT.md), das [Änderungsprotokoll](../../CHANGELOG.md), den [Veröffentlichungsprozess](../RELEASING.md) und die [Repository- und Commit-Regeln](../REPOSITORY.md).
 - Geben Sie reproduzierbare Schritte und Testergebnisse an, entfernen Sie jedoch persönliche Gerätenamen, Kennungen und private Protokolle.
 
 ## Lizenz

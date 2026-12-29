@@ -10,6 +10,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Check public repository constraints
+        run: ./Scripts/check-public.sh --skip-tests
       - name: Run unit tests
         run: swift test
       - name: Build release

@@ -103,7 +103,7 @@ swift build -c release
 - [기여 가이드](../../CONTRIBUTING.md)를 읽어주세요.
 - 버그는 [버그 보고 양식](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml)으로 보고하세요.
 - 기능 제안은 [기능 요청 양식](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)으로 보내주세요.
-- [보안 정책](../../SECURITY.md), [행동 강령](../../CODE_OF_CONDUCT.md), [변경 로그](../../CHANGELOG.md), [릴리스 절차](../RELEASING.md)도 확인하세요.
+- [보안 정책](../../SECURITY.md), [행동 강령](../../CODE_OF_CONDUCT.md), [변경 로그](../../CHANGELOG.md), [릴리스 절차](../RELEASING.md), [저장소 및 커밋 규칙](../REPOSITORY.md)도 확인하세요.
 - 재현 단계와 테스트 출력을 포함하되 개인 기기 이름, 식별자, 비공개 로그는 제거하세요.
 
 ## 라이선스

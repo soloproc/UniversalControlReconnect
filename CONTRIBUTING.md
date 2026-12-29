@@ -39,6 +39,7 @@ It opens Display settings, toggles the real Universal Control master switch, and
 - Only change the Universal Control master switch; preserve the other two options.
 - Keep diagnostic dumps, internal notes, `.build`, `build`, and `dist` out of Git.
 - Preserve the stable bundle identifier and designated requirement unless a release deliberately migrates signing identities.
+- Follow the [Repository and Commit Constraints](docs/REPOSITORY.md) for local/public separation, hooks, and release rules.
 
 ## Releases
 

@@ -122,7 +122,7 @@ swift build -c release
 - 阅读[贡献指南](../../CONTRIBUTING.md)。
 - 使用 [Bug 报告表单](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml) 报告问题。
 - 使用[功能建议表单](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)提出建议。
-- 阅读[安全政策](../../SECURITY.md)、[行为准则](../../CODE_OF_CONDUCT.md)、[变更日志](../../CHANGELOG.md)和[发布流程](../RELEASING.md)。
+- 阅读[安全政策](../../SECURITY.md)、[行为准则](../../CODE_OF_CONDUCT.md)、[变更日志](../../CHANGELOG.md)、[发布流程](../RELEASING.md)和[仓库与提交规则](../REPOSITORY.md)。
 - 请提供可复现步骤和测试输出，并移除个人设备名称、标识符和隐私日志。
 
 ## 许可证
