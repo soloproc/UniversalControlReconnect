@@ -1,5 +1,7 @@
 <div align="center">
 
+![Couverture du projet Universal Control Reconnect générée par IA](../assets/github-cover.png)
+
 # Universal Control Reconnect
 
 **Rétablissez en un clic les connexions Universal Control qui ne répondent plus sur macOS.**
@@ -15,6 +17,10 @@
 </div>
 
 Une application native pour la barre des menus de macOS qui réinitialise uniquement l’interrupteur principal d’Universal Control et vérifie l’apparition d’une véritable session de partage du pointeur. Elle ne confond pas l’état de préparation Bluetooth ou P2P avec une connexion réussie.
+
+![Illustration conceptuelle du menu Universal Control Reconnect générée par IA](../assets/app-preview.png)
+
+<p align="center"><sub>Illustration conceptuelle générée par IA, et non une capture réelle. Tous les noms d’appareils et les données affichées sont fictifs.</sub></p>
 
 ## Fonctionnalités
 

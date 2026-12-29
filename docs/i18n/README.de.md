@@ -1,5 +1,7 @@
 <div align="center">
 
+![KI-generiertes Projektcover für Universal Control Reconnect](../assets/github-cover.png)
+
 # Universal Control Reconnect
 
 **Stellen Sie nicht reagierende Universal-Control-Verbindungen unter macOS mit einem Klick wieder her.**
@@ -15,6 +17,10 @@
 </div>
 
 Eine native macOS-App für die Menüleiste, die nur den Hauptschalter von Universal Control zurücksetzt und überprüft, ob tatsächlich eine Sitzung zur gemeinsamen Zeigerverwendung entsteht. Bluetooth- oder P2P-Bereitschaft wird nicht fälschlich als erfolgreiche Verbindung gemeldet.
+
+![KI-generierte Konzeptdarstellung des Universal Control Reconnect-Menüs](../assets/app-preview.png)
+
+<p align="center"><sub>KI-generierte Konzeptdarstellung, kein echter Screenshot. Alle Gerätenamen und angezeigten Daten sind fiktiv.</sub></p>
 
 ## Funktionen
 

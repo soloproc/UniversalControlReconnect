@@ -1,5 +1,7 @@
 <div align="center">
 
+![AI-generated Universal Control Reconnect project cover](docs/assets/github-cover.png)
+
 # Universal Control Reconnect
 
 **One-click recovery for unresponsive Universal Control connections on macOS.**
@@ -15,6 +17,10 @@
 </div>
 
 A native macOS menu-bar app that resets only the Universal Control master switch and verifies that a real pointer-sharing session appears. It does not mistake Bluetooth or peer-to-peer readiness for a successful connection.
+
+![AI-generated concept illustration of the Universal Control Reconnect menu](docs/assets/app-preview.png)
+
+<p align="center"><sub>AI-generated concept illustration, not a real screenshot. All device names and interface data are fictional.</sub></p>
 
 ## Contents
 

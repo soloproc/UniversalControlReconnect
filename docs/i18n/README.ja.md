@@ -1,5 +1,7 @@
 <div align="center">
 
+![AI が生成した Universal Control Reconnect のプロジェクトカバー](../assets/github-cover.png)
+
 # Universal Control Reconnect
 
 **macOS で応答しない Universal Control 接続をワンクリックで復旧します。**
@@ -15,6 +17,10 @@
 </div>
 
 Universal Control のマスタースイッチだけをリセットし、ポインター共有セッションが実際に確立されたことを確認する、ネイティブな macOS メニューバーアプリです。Bluetooth や P2P の準備完了を接続成功と誤って報告しません。
+
+![AI が生成した Universal Control Reconnect メニューの概念図](../assets/app-preview.png)
+
+<p align="center"><sub>AI 生成の概念イラストであり、実際のスクリーンショットではありません。デバイス名と画面内のデータはすべて架空です。</sub></p>
 
 ## 特徴
 

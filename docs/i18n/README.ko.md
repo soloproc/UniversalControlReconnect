@@ -1,5 +1,7 @@
 <div align="center">
 
+![AI로 생성한 Universal Control Reconnect 프로젝트 커버](../assets/github-cover.png)
+
 # Universal Control Reconnect
 
 **macOS에서 응답하지 않는 유니버설 컨트롤 연결을 한 번의 클릭으로 복구합니다.**
@@ -15,6 +17,10 @@
 </div>
 
 유니버설 컨트롤 마스터 스위치만 재설정하고 실제 포인터 공유 세션이 생성되었는지 확인하는 네이티브 macOS 메뉴 막대 앱입니다. Bluetooth 또는 P2P 준비 상태를 연결 성공으로 잘못 표시하지 않습니다.
+
+![AI로 생성한 Universal Control Reconnect 메뉴 개념 그림](../assets/app-preview.png)
+
+<p align="center"><sub>AI로 생성한 개념 이미지이며 실제 스크린샷이 아닙니다. 모든 기기 이름과 화면 데이터는 가상입니다.</sub></p>
 
 ## 주요 기능
 
