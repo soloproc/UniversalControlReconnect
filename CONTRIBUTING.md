@@ -2,6 +2,8 @@
 
 Thank you for improving Universal Control Reconnect.
 
+By participating in this project, you agree to follow the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Development setup
 
 Use macOS 13 or later with Swift 5.9 or later. The package has no external dependencies.
@@ -37,6 +39,10 @@ It opens Display settings, toggles the real Universal Control master switch, and
 - Only change the Universal Control master switch; preserve the other two options.
 - Keep diagnostic dumps, internal notes, `.build`, `build`, and `dist` out of Git.
 - Preserve the stable bundle identifier and designated requirement unless a release deliberately migrates signing identities.
+
+## Releases
+
+Maintainers can find versioning, verification, tagging, and automated publication instructions in the [Release Process](docs/RELEASING.md).
 
 ## Pull requests
 

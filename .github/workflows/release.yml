@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: macos-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Test, build, and sign app
+        run: OPEN_APP=0 ./build-app.sh
+
+      - name: Package and publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          VERSION="${GITHUB_REF_NAME#v}"
+          ZIP="dist/UniversalControlReconnect-${VERSION}-macos.zip"
+          ditto -c -k --keepParent "dist/通用控制重连.app" "$ZIP"
+          shasum -a 256 "$ZIP" > "${ZIP}.sha256"
+          gh release create "$GITHUB_REF_NAME" \
+            "$ZIP" \
+            "${ZIP}.sha256" \
+            --title "Universal Control Reconnect ${VERSION}" \
+            --generate-notes \
+            --verify-tag

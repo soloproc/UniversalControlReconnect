@@ -103,6 +103,7 @@ swift build -c release
 - 閱讀[貢獻指南](../../CONTRIBUTING.md)。
 - 使用 [Bug 回報表單](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=bug_report.yml) 回報問題。
 - 使用[功能建議表單](https://github.com/soloproc/UniversalControlReconnect/issues/new?template=feature_request.yml)提出建議。
+- 閱讀[安全政策](../../SECURITY.md)、[行為準則](../../CODE_OF_CONDUCT.md)、[變更日誌](../../CHANGELOG.md)和[發布流程](../RELEASING.md)。
 - 提供可重現步驟與測試輸出時，請移除個人裝置名稱、識別碼與隱私日誌。
 
 ## 授權條款
